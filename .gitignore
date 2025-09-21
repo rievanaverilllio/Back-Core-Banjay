@@ -1,0 +1,17 @@
+# Binaries
+/bin/
+/build/
+*.exe
+*.dll
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env & logs
+.env
+*.log
